@@ -1,3 +1,3 @@
-- [Home](Home)
-- [Persistence](Persistence)
-  - [ERD (Payment)](ERD (Payment))
+[Home](Home)
+[Persistence](Persistence)
+[ERD (Payment)](ERD (Payment))
